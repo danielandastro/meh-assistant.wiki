@@ -19,3 +19,5 @@ define - define a word
 
 0.6
 time - display current system time
+
+exit - exit the system
